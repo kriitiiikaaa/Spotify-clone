@@ -1,0 +1,62 @@
+.playerSection {
+  width: 100%;
+  height: 5rem;
+  margin-top: 0.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.music-controller {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.player {
+  display: flex;
+}
+
+.player-btns {
+  font-size: 1.1rem;
+  margin: 0.4rem 1rem;
+  color: rgb(235, 227, 227);
+  cursor: pointer;
+}
+
+.player-btns:hover {
+  color: white;
+  transform: scale(1.02);
+}
+
+#progressBar {
+  width: 600px;
+  height: 4px;
+  background-color: #333;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.player-bar {
+  color: white;
+  display: flex;
+  align-items: center;
+}
+
+.playerSection img {
+  height: 4rem;
+  width: 4rem;
+  border-radius: 10px;
+  padding: 0.3rem;
+}
+
+.img-title-info {
+  font-size: 0.9rem;
+  margin-left: 1rem;
+}
+
+.img-des-info {
+  font-size: 0.8rem;
+  color: rgb(180, 180, 180);
+  margin-left: 1rem;
+}

@@ -1,0 +1,108 @@
+body {
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+}
+
+/* LAYOUT */
+.layout {
+  display: flex;
+  flex-grow: 1;
+  overflow: auto;
+  color: white;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 260px;
+  background: #121212;
+  padding: 15px;
+}
+
+.library-card {
+  background: #181818;
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 8px;
+}
+
+.library-card button {
+  margin-top: 10px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  border: none;
+}
+
+/* MAIN CONTENT */
+.content {
+  flex: 1;
+  padding: 20px;
+  background: linear-gradient(#1f1f1f, #121212);
+  overflow: auto;
+}
+
+section {
+  margin-bottom: 40px;
+}
+
+.music-section {
+  margin: 1rem 0 2rem 2rem;
+}
+
+.music-card img {
+  height: 10rem;
+  width: 10rem;
+  border-radius: 5px;
+}
+
+.music-card {
+  width: 12rem;
+  padding: 0.8rem;
+  border-radius: 5px;
+  position: relative;
+}
+
+.music-card:hover {
+  background-color: gray;
+}
+
+.songs {
+  margin: 2rem 0;
+  display: flex;
+  overflow-x: auto;
+}
+
+.content::-webkit-scrollbar,
+.songs::-webkit-scrollbar,
+.music-section::-webkit-scrollbar {
+  display: none;
+  scrollbar-width: none;
+}
+
+.img-title {
+  margin: 0.7rem 0;
+  font-size: 1.2rem;
+}
+
+.img-description {
+  font-size: 1rem;
+  color: rgb(199, 199, 199);
+}
+
+.music-play-btn {
+  color: rgb(81, 240, 81);
+  font-size: 2rem;
+  position: absolute;
+  background-color: black;
+  width: 2rem;
+  display: flex;
+  border-radius: 20rem;
+  transform: translate(110px, -40px);
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.music-card:hover .music-play-btn {
+  opacity: 1;
+  transform: translate(110px, -50px);
+}
